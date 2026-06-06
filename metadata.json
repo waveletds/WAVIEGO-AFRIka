@@ -1,0 +1,6 @@
+{
+  "name": "WavieBank",
+  "description": "An AI-powered digital banking platform operating in an interactive WhatsApp chat emulation, featuring real-time wallets, virtual cards, bill payments, and agentic assistant workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
